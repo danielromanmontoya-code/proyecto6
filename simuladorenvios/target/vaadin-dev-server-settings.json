@@ -1,0 +1,18 @@
+{
+  "frontendFolder": "C:/Users/danie/Downloads/actividad5-_6/Actividad6/simuladorenvios/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "C:/Users/danie/Downloads/actividad5-_6/Actividad6/simuladorenvios/frontend/generated/jar-resources",
+  "staticOutput": "target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "target/classes/META-INF/VAADIN/webapp/../config/",
+  "frontendBundleOutput": "target/classes/META-INF/VAADIN/webapp/",
+  "devBundleOutput": "C:/Users/danie/Downloads/actividad5-_6/Actividad6/simuladorenvios/src/main/dev-bundle/webapp",
+  "devBundleStatsOutput": "C:/Users/danie/Downloads/actividad5-_6/Actividad6/simuladorenvios/src/main/dev-bundle/config",
+  "jarResourcesFolder": "C:/Users/danie/Downloads/actividad5-_6/Actividad6/simuladorenvios/frontend/generated/jar-resources",
+  "generatedFlowImportsFolder": "target/frontend",
+  "themeName": "",
+  "clientServiceWorkerSource": "C:\\Users\\danie\\Downloads\\actividad5-_6\\Actividad6\\simuladorenvios\\target\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}
